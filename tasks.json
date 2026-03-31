@@ -1,0 +1,26 @@
+[
+    {
+        "id": 1,
+        "task": "Complete Python project",
+        "priority": "High",
+        "status": false
+    },
+    {
+        "id": 2,
+        "task": "Apply for jobs",
+        "priority": "Medium",
+        "status": false
+    },
+    {
+        "id": 3,
+        "task": "Revise DSA concepts",
+        "priority": "Low",
+        "status": true
+    },
+    {
+        "id": 4,
+        "task": "wash your face",
+        "priority": "low",
+        "status": true
+    }
+]
